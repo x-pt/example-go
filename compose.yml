@@ -1,0 +1,4 @@
+services:
+    example-go:
+        build: .
+        image: example-go
